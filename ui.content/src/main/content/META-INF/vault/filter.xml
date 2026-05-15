@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/buzz" mode="merge"/>
+    <filter root="/content/buzz" mode="merge"/>
+    <filter root="/content/dam/buzz" mode="merge">
+        <exclude pattern="/content/dam/buzz(/.*)?"/>
+        <include pattern="/content/dam/buzz/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/buzz/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/buzz" mode="merge"/>
+</workspaceFilter>
